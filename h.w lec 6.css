@@ -1,0 +1,13 @@
+#bgi {
+    background-image: url(https://2img.net/h/up.3dlat.com/uploads/3dlat.com_140364490013.jpg);
+    background-size: cover;
+}
+.jumbotron {
+    background-image: url(https://s.widget-club.com/images/YyiR86zpwIMIfrCZoSs4ulVD9RF3/4715e8af53c3608c4228db3e240157ee/BYu3CGsNWrKExgJPynpL.jpg?q=70&w=500);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.paragraph {
+    font-size: 19px;
+    display: inline-block;
+}
